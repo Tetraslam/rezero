@@ -58831,3 +58831,8 @@
 {"ts": 1771140698.7166445, "dir": "STA->AP", "dev": "/dev/ttyUSB1", "type": "LOG", "conn": 0, "port": 0, "len": 144, "payload_hex": "776966693a20686220737369643d524144434c4f4650565f383339383139207374617475733d3320727373693d2d32312069703d3139322e3136382e302e322067773d3139322e3136382e302e312064726f6e655f69703d3139322e3136382e"}
 {"ts": 1771140700.2331014, "dir": "AP->STA", "dev": "/dev/ttyUSB0", "type": "HELLO", "conn": 0, "port": 0, "len": 2, "payload_hex": "4150"}
 {"ts": 1771140700.255233, "dir": "STA->AP", "dev": "/dev/ttyUSB1", "type": "HELLO", "conn": 0, "port": 0, "len": 3, "payload_hex": "535441"}
+{"ts": 1771140702.2338734, "dir": "AP->STA", "dev": "/dev/ttyUSB0", "type": "HELLO", "conn": 0, "port": 0, "len": 2, "payload_hex": "4150"}
+{"ts": 1771140702.256241, "dir": "STA->AP", "dev": "/dev/ttyUSB1", "type": "HELLO", "conn": 0, "port": 0, "len": 3, "payload_hex": "535441"}
+{"ts": 1771140703.7164948, "dir": "STA->AP", "dev": "/dev/ttyUSB1", "type": "LOG", "conn": 0, "port": 0, "len": 144, "payload_hex": "776966693a20686220737369643d524144434c4f4650565f383339383139207374617475733d3320727373693d2d32322069703d3139322e3136382e302e322067773d3139322e3136382e302e312064726f6e655f69703d3139322e3136382e"}
+{"ts": 1771140704.235163, "dir": "AP->STA", "dev": "/dev/ttyUSB0", "type": "HELLO", "conn": 0, "port": 0, "len": 2, "payload_hex": "4150"}
+{"ts": 1771140704.2575743, "dir": "STA->AP", "dev": "/dev/ttyUSB1", "type": "HELLO", "conn": 0, "port": 0, "len": 3, "payload_hex": "535441"}
